@@ -1,0 +1,10 @@
+[project]
+name = "mp-cookbook"
+version = "0.1.0"
+description = "Python multiprocessing cookbook (TR)"
+authors = [{ name = "Melih Kocaadam" }]
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "black"]
